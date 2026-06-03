@@ -1,0 +1,34 @@
+{
+  "video": {
+    "codec": "libx264",
+    "preset": "slow",
+    "crf": 18,
+    "resolution": "1920x1080",
+    "framerate": 30,
+    "pixelFormat": "yuv420p",
+    "profile": "high"
+  },
+  "recording": {
+    "display": "\\\\.\\DISPLAY1",
+    "offsetX": 0,
+    "offsetY": 0,
+    "showCursor": true
+  },
+  "terminal": {
+    "backgroundColor": "#0C0C0C",
+    "foregroundColor": "#CCCCCC",
+    "fontSize": 14,
+    "fontFamily": "Cascadia Code"
+  },
+  "delays": {
+    "betweenCommands": 3000,
+    "afterBanner": 1500,
+    "commandTimeout": 30000,
+    "introSlide": 5000
+  },
+  "cleanup": {
+    "deleteTestData": true,
+    "restoreResolution": true,
+    "exitFullScreen": true
+  }
+}

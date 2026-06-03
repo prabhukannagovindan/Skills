@@ -1,0 +1,36 @@
+{
+  "name": "agent-demo-video-creator",
+  "displayName": "Agent Demo Video Creator",
+  "description": "Automatically creates professional demo videos for AI agents. Analyzes agent folders, generates test data, records with FFmpeg, outputs MP4 videos.",
+  "version": "1.0.0",
+  "location": "C:\\SunShine\\Agents\\Agent demo video creator",
+  "entryPoint": "AgentDemoCreator.ps1",
+  "commands": {
+    "create-demo": {
+      "description": "Create a demo video for an agent",
+      "usage": "create-demo <agent-path>",
+      "aliases": ["demo", "record", "video"],
+      "parameters": {
+        "agentPath": {
+          "type": "string",
+          "required": true,
+          "description": "Path to agent folder"
+        }
+      }
+    },
+    "setup": {
+      "description": "Install dependencies",
+      "usage": "setup",
+      "aliases": ["install", "init"]
+    }
+  },
+  "requirements": {
+    "powershell": "5.1+",
+    "ffmpeg": "required"
+  },
+  "usage": {
+    "direct": "cd \"C:\\SunShine\\Agents\\Agent demo video creator\" && .\\AgentDemoCreator.ps1 -AgentPath <path>",
+    "wrapper": "agent-demo-video-creator.cmd demo <path>",
+    "alias": "demovideo <path>"
+  }
+}
